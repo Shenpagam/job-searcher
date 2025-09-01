@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CareerPulse | Job Search Aggregator</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="shortcut icon" href="https://static.vecteezy.com/system/resources/thumbnails/003/767/032/small/promotion-black-glyph-icon-vector.jpg" type="image/x-icon">
+  </head>
+  <body>
+    <header>
+      <h1><i class="fa-solid fa-circle-plus"></i> CareerPulse</h1>
+      <p>Your Gateway to Global Job Opportunities</p>
+    </header>
+
+    <form id="searchForm">
+      <input
+        type="text"
+        id="keyword"
+        placeholder="Keyword (e.g. developer)"
+        required
+      />
+      <input type="text" id="location" placeholder="Location (e.g. New York)" />
+      <button id="searchbtn" type="submit">Search</button>
+    </form>
+
+    <button id="viewSaved">View Saved Jobs</button>
+
+    <div id="jobs"></div>
+    <button id="loadMore" style="display: none">Load More</button>
+    <div id="savedJobs" style="display: none"></div>
+
+    <section class="testimonials-section">
+      <h2 class="testimonials-title">What Our Users Say</h2>
+      <div class="testimonial-card-wrapper">
+        <div class="testimonial-card">
+          <p class="testimonial-text">
+            "I found my dream job within a week! This platform is simple,
+            powerful, and super efficient."
+          </p>
+          <div class="testimonial-user">
+            <img
+              src="https://media.istockphoto.com/id/2042526830/photo/successful-businesswoman-using-laptop-working-in-office-business-technology-corporate-concept.jpg?s=612x612&w=0&k=20&c=-NJyxcMesUAKzzPwoHXC10ZuBHPGa1dRp1gFl2T37o8="
+              alt="User 2"
+            />
+            <div>
+              <h4>Riya S</h4>
+              <span>Software Developer, India</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <p class="testimonial-text">
+            "The saved jobs feature is a lifesaver. I apply when I'm ready, and
+            nothing gets lost."
+          </p>
+          <div class="testimonial-user">
+            <img
+              src="https://t3.ftcdn.net/jpg/02/00/90/24/360_F_200902415_G4eZ9Ok3Ypd4SZZKjc8nqJyFVp1eOD6V.jpg"
+              alt="User 1"
+            />
+            <div>
+              <h4>John P</h4>
+              <span>Data Analyst, USA</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <p class="testimonial-text">
+            "Perfect for remote job seekers. I found global opportunities
+            tailored to my skills."
+          </p>
+          <div class="testimonial-user">
+            <img
+              src="https://t3.ftcdn.net/jpg/12/97/37/22/360_F_1297372267_hxragDzE0Lhq60KP56xwsIq3TdHvA2vL.jpg"
+              alt="User 3"
+            />
+            <div>
+              <h4>Ram Ganesh K</h4>
+              <span>UI/UX Designer, Singapore</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 CareerPulse | Built to Empower Careers Worldwide</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

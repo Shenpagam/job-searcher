@@ -1,0 +1,286 @@
+:root {
+  --primary: #1e3a5f;
+  --accent: rgb(1, 109, 95);
+  --bg: #f0f4f8;
+  --card-bg: #ffffff;
+  --text: #1c1c1c;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  height: 100%;
+  font-family: "Segoe UI", sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+header {
+  height: 15vh;
+  background-color: var(--primary);
+  padding: 1rem 2rem;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  margin: 0;
+}
+
+footer {
+  height: 10vh;
+  background-color: var(--primary);
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+form {
+  height: 5vh;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin: 2rem auto;
+  max-width: 800px;
+  flex-wrap: wrap;
+}
+
+input,
+button {
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  background-color: var(--accent);
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+button:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+}
+
+#jobs,
+#savedJobs {
+  height: 5vh;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+  padding: 1rem 2rem;
+}
+
+.job {
+  height: 50vh;
+  background-color: var(--card-bg);
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  padding: 1rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.job:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.saved {
+  background-color: #ccc;
+  color: black;
+}
+
+.deleteBtn {
+  background-color: #d9534f;
+  color: white;
+}
+
+#searchbtn {
+  background-color: var(--accent);
+}
+
+#viewSaved,
+#loadMore {
+  margin: 1rem 2rem;
+  padding: 0.75rem 1rem;
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#viewSaved:hover,
+#loadMore:hover {
+  background-color: #163150;
+}
+
+.testimonials-section {
+  height: 80vh;
+  padding: 60px 20px;
+  background-color: #f1f2f7;
+  text-align: center;
+}
+
+.testimonials-title {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #2c3e50;
+  font-weight: bold;
+}
+
+.testimonial-card-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.testimonial-card {
+  background-color: #ffffff;
+  border: 2px solid #cfd8e4;
+  border-radius: 15px;
+  padding: 20px;
+  width: 320px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.testimonial-text {
+  font-size: 0.95rem;
+  color: #444c5c;
+  margin-bottom: 20px;
+}
+
+.testimonial-user {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.testimonial-user img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.testimonial-user h4 {
+  margin: 0;
+  font-size: 1rem;
+  color: #2e3a59;
+}
+
+.testimonial-user span {
+  font-size: 0.85rem;
+  color: #7a8699;
+}
+/* Tablet Screens (≤1024px) */
+@media (max-width: 1024px) {
+  header {
+    flex-direction: column;
+    height: auto;
+    text-align: center;
+    gap: 10px;
+  }
+
+  form {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+  }
+
+  input,
+  button {
+    width: 90%;
+  }
+
+  #viewSaved,
+  #loadMore {
+    width: 91%;
+    margin: 1.5rem;
+  }
+  .testimonials-section{
+    height: 130vh;
+  }
+  .testimonial-card-wrapper {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .testimonial-card {
+    width: 45%;
+  }
+
+  #jobs,
+  #savedJobs {
+    
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  }
+
+  .job {
+    height: auto;
+    padding: 1rem;
+  }
+}
+
+/* Mobile Screens (≤600px) */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.4rem;
+  }
+
+  header p {
+    font-size: 0.9rem;
+  }
+
+  input,
+  button {
+    font-size: 0.80rem;
+  }
+
+  .testimonial-card {
+    width: 90%;
+  }
+
+  .testimonial-text {
+    font-size: 0.9rem;
+  }
+
+  .testimonial-user h4 {
+    font-size: 0.95rem;
+  }
+
+  .testimonial-user span {
+    font-size: 0.8rem;
+  }
+  .testimonials-section{
+    height: 130vh;
+  }
+  .testimonials-title {
+    font-size: 1.5rem;
+  }
+
+  footer {
+    font-size: 0.85rem;
+    padding: 20px;
+  }
+}
