@@ -74,23 +74,24 @@ button:hover {
   transform: translateY(-3px) scale(1.03);
   box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
 }
-
 #jobs,
 #savedJobs {
-  height: 5vh;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1rem;
-  padding: 1rem 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+  margin-top: 1rem;
 }
-
 .job {
-  height: 50vh;
   background-color: var(--card-bg);
   border-radius: 12px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
-  padding: 1rem;
+  padding: 1.2rem;
   transition: transform 0.3s, box-shadow 0.3s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 220px;  /* enough space for job info */
 }
 
 .job:hover {
